@@ -24,4 +24,12 @@ class AVDatabase extends Dexie {
   }
 }
 export const db = new AVDatabase()
-export const todayKey = () => new Date().toLocaleDateString('en-CA')
+
+export const todayKey = () => {
+  const now = new Date()
+  const year = now.getFullYear()
+  const month = String(now.getMonth() + 1).padStart(2, '0')
+  const day = String(now.getDate()).padStart(2, '0')
+
+  return `${year}-${month}-${day}`
+}
