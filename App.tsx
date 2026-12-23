@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Activity, ArrowUpRight, BookOpen, Brain, BriefcaseBusiness, Check, ChevronRight, CircleDollarSign, Clapperboard, Droplets, Dumbbell, Film, Heart, Home, Moon, Plus, Settings2, ShoppingBag, Sparkles, Target, TrendingUp, Utensils, Wallet, Waves, NotebookPen, GraduationCap, Flame } from 'lucide-react'
+
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, todayKey } from './db'
 import CrownScene from './CrownScene'
