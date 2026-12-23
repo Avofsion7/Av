@@ -1,12 +1,7 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import {
-  Activity, ArrowUpRight, BookOpen, Brain, BriefcaseBusiness,
-  ChevronLeft, ChevronRight, Clapperboard, Droplets, Dumbbell,
-  Heart, Home, Moon, Plus, ShoppingBag, Target, TrendingUp,
-  Utensils, Wallet, NotebookPen, GraduationCap, Flame, Sparkles
-} from 'lucide-react'
+import { Activity, ArrowUpRight, BookOpen, Brain, BriefcaseBusiness, ChevronRight, Clapperboard, Droplets, Dumbbell, Heart, Home, Moon, Plus, Settings2, ShoppingBag, Sparkles, Target, Utensils, Wallet, NotebookPen, GraduationCap, Flame } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, todayKey } from './db'
