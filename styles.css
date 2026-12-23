@@ -9,4 +9,14 @@
 .crown-scene{width:min(360px,38vw);height:265px;position:relative;flex:0 0 auto;touch-action:pan-y;filter:drop-shadow(0 18px 28px rgba(0,0,0,.32))}
 .crown-scene canvas{display:block}
 .scene-hint{position:absolute;bottom:3px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:7px;letter-spacing:1.4px;color:#8b806a;pointer-events:none}
-@media(max-width:700px){.crown-scene{width:145px;height:165px;margin-right:-8px}.scene-hint{font-size:5px;letter-spacing:.7px}}
+@media(max-width:700px){
+  .crown-scene{
+    width:170px;
+    height:185px;
+    margin-right:-8px;
+  }
+  .scene-hint{
+    font-size:6px;
+    letter-spacing:.7px;
+  }
+}
